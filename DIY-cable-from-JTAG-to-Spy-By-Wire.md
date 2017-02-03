@@ -42,21 +42,21 @@ Build steps
 
 1. Attach the 14-pin socket with the stress reliever: align the wire as in this picture, check that the metal pins "hug" each wire, and press, first by hand, then use vice, or hit it with something until the two plastic ends are completely joined.
 
-[[images/Edb-programming-header-step-0.jpg]]
+![Step 0](images/Edb-programming-header-step-0.jpg)
 
 1. Isolate the wires from the ribbon cable listed in the Pinout section by cutting the insulation between wires with a knife. Leave the unused wires uncut and together, they will sever as support.
 
 1. Arrange the wires in order, bending as necessary. Cut the length of each wire so that the tips are aligned. Each length will be different. Put solder on each wire right after stripping it, before moving on to the next one, so that the strands stay together.
-[[images/Edb-programming-header-step-1.jpg]]
+![Step 1](images/Edb-programming-header-step-1.jpg)
 
 1. Cut 4 pins out of the 0.05 header strip (cut at 5th). Put some solder on the header pins on the side where the wires will go, to make soldering the wires easier.
 
 1. Solder the wires to the header pins.
-[[images/Edb-programming-header-step-2.jpg]]
+![Step 2](images/Edb-programming-header-step-2.jpg)
 
 1. Test that there are no shorts between the 4 pins. Connect to FET, test that voltage between Vreg an GND is 3.3v or 3.0v.
 
 1. Use the two "flaps" of the ribbon cable as support on either side of the 4-pin header. Cut to match length. And wrap tightly with electrical tape.
-[[images/Edb-programming-header-step-3.jpg]]
+![Step 3](images/Edb-programming-header-step-3.jpg)
 
 1. Test by flashing an application.
